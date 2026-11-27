@@ -16,7 +16,7 @@ Please see the following for further information about the event.
 
 **How do I regsiter my child for the fun run?**
 
-Enter here how - [https://wdl-sportsdevelopment.classforkids.io/term/81]
+Entries will open around April 2027. We will update this page with the entry link nearer the time. 
 
 **When and where does the fun run start?**
 
